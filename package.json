@@ -1,0 +1,22 @@
+{
+	"name": "sharkord-bot",
+	"version": "1.0.0",
+	"description": "",
+	"main": "index.js",
+	"scripts": {
+		"test": "node index.js"
+	},
+	"keywords": [],
+	"author": "Mafupa",
+	"license": "ISC",
+	"type": "commonjs",
+	"dependencies": {
+		"@trpc/client": "^11.10.0",
+		"dotenv": "^17.3.1",
+		"figlet": "^1.10.0",
+		"ws": "^8.19.0"
+	},
+	"devDependencies": {
+		"nodemon": "^3.1.11"
+	}
+}
